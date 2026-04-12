@@ -1,0 +1,433 @@
+title,category,label
+"React v18.0.0 Release Notes – React Blog",deep_focus,focused
+"Understanding useEffect | React Documentation",deep_focus,focused
+"Advanced Python: Metaclasses - Real Python",deep_focus,focused
+"CS50 2022 - Lecture 3 - Algorithms - YouTube",deep_focus,focused
+"MIT 6.006 Introduction to Algorithms, Fall 2011 - YouTube",deep_focus,focused
+"Stanford CS224N: NLP with Deep Learning | Winter 2021 | Lecture 1",deep_focus,focused
+"AWS Documentation: Amazon EC2 Instances",deep_focus,focused
+"kubernetes/kubernetes: Production-Grade Container Scheduling",deep_focus,focused
+"MDN Web Docs: CSS Grid Layout",deep_focus,focused
+"Rust Programming Language - The Rust Book",deep_focus,focused
+"Go by Example: Goroutines",deep_focus,focused
+"C++ Reference: std::vector",deep_focus,focused
+"PostgreSQL: Documentation: 14: SELECT",deep_focus,focused
+"Docker Run Reference | Docker Documentation",deep_focus,focused
+"Next.js App Router Data Fetching",deep_focus,focused
+"Tailwind CSS - Rapidly build modern websites",deep_focus,focused
+"MongoDB Manual - Aggregation Pipeline",deep_focus,focused
+"TypeScript Handbook - Utility Types",deep_focus,focused
+"Django documentation | Django",deep_focus,focused
+"Spring Boot Reference Documentation",deep_focus,focused
+"Deep Learning Book - Ian Goodfellow",deep_focus,focused
+"arXiv:2303.08774 [cs.CL] GPT-4 Technical Report",deep_focus,focused
+"Google Scholar: Attention is all you need",deep_focus,focused
+"PubMed: Neuroplasticity in learning",deep_focus,focused
+"JSTOR: The History of Computation",deep_focus,focused
+"ResearchGate - Profile of Yann LeCun",deep_focus,focused
+"IEEE Xplore - IEEE Transactions on Neural Networks",deep_focus,focused
+"Nature: Recent advancements in quantum computing",deep_focus,focused
+"ScienceDirect - Machine Learning Applications",deep_focus,focused
+"Elsevier - Journal of Computer and System Sciences",deep_focus,focused
+"LeetCode - Two Sum",deep_focus,focused
+"HackerRank - 30 Days of Code",deep_focus,focused
+"Codeforces - Round #790 (Div. 4)",deep_focus,focused
+"freeCodeCamp - Responsive Web Design Certification",deep_focus,focused
+"Codecademy - Learn Java",deep_focus,focused
+"Exercism - Rust Track",deep_focus,focused
+"Codewars - Train your coding skills",deep_focus,focused
+"Kaggle - Titanic: Machine Learning from Disaster",deep_focus,focused
+"Project Euler - Problem 1",deep_focus,focused
+"NeetCode - Blind 75 List",deep_focus,focused
+"DataCamp - Introduction to Python",deep_focus,focused
+"Educative - Grokking the System Design Interview",deep_focus,focused
+"Frontend Mentor - Challenges",deep_focus,focused
+"Pluralsight - C# Fundamentals",deep_focus,focused
+"Udemy - 100 Days of Code: The Complete Python Pro Bootcamp",deep_focus,focused
+"Coursera - Machine Learning by Andrew Ng",deep_focus,focused
+"edX - CS50's Introduction to Computer Science",deep_focus,focused
+"CodeSignal - Interview Practice",deep_focus,focused
+"GeeksforGeeks - Binary Search Tree",deep_focus,focused
+"W3Schools - SQL Tutorial",deep_focus,focused
+"Pomodoro Timer Online - Pomofocus",deep_focus,focused
+"Study With Me - 4 Hour Pomodoro Session - YouTube",deep_focus,focused
+"Binaural Beats for Deep Focus - YouTube",deep_focus,focused
+"Classical Music for Studying & Brain Power | Mozart, Vivaldi, Tchaikovsky",deep_focus,focused
+"Deep Focus Music To Improve Concentration - 12 Hours",deep_focus,focused
+"White Noise for Studying - 10 Hours",deep_focus,focused
+"Rain Sounds for Sleeping and Studying - Dark Screen",deep_focus,focused
+"Ambient Study Music To Concentrate",deep_focus,focused
+"Alpha Waves | Improve Your Memory | Super Intelligence",deep_focus,focused
+"Interstellar Main Theme - Extra Extended - Soundtrack by Hans Zimmer",deep_focus,focused
+"Library Sounds | Study Ambience | 2 Hours",deep_focus,focused
+"Coffee Shop Ambience - Relaxing Jazz Music for Study",deep_focus,focused
+"Brown Noise for ADHD Focus | 8 Hours",deep_focus,focused
+"Focus Music: Work & Study Background Music",deep_focus,focused
+"Lo-Fi Beats to Code to | 24/7 Radio",deep_focus,focused
+"Instrumental Music for Working - YouTube",deep_focus,focused
+"Ghibli Studio Soundtrack - Relaxing Piano Studio Ghibli",deep_focus,focused
+"Dark Academia Ambient Music | Classical Study Playlist",deep_focus,focused
+"Brain Food: Music to Focus - Spotify",deep_focus,focused
+"Focus Flow - Apple Music",deep_focus,focused
+"Vim Documentation: help - vimonline",deep_focus,focused
+"Linux man pages: ls(1)",deep_focus,focused
+"Nginx Configuration Manual",deep_focus,focused
+"Apache HTTP Server Version 2.4 Documentation",deep_focus,focused
+"Redis commands - SET",deep_focus,focused
+"Elasticsearch Guide [8.6] | Elastic",deep_focus,focused
+"Firebase Realtime Database - Read and Write Data",deep_focus,focused
+"Stripe API Reference - Charges",deep_focus,focused
+"Twilio Docs - Send an SMS message",deep_focus,focused
+"GraphQL: A query language for your API",deep_focus,focused
+"Webpack Concepts",deep_focus,focused
+"Babel · The compiler for next generation JavaScript",deep_focus,focused
+"Vite - Next Generation Frontend Tooling",deep_focus,focused
+"Redux Fundamentals, Part 1: State Management",deep_focus,focused
+"Vue.js - The Progressive JavaScript Framework",deep_focus,focused
+"Svelte - Cybernetically enhanced web apps",deep_focus,focused
+"Angular - Getting Started",deep_focus,focused
+"Flutter - Build apps for any screen",deep_focus,focused
+"React Native · A framework for building native apps",deep_focus,focused
+"Kotlin Programming Language",deep_focus,focused
+"Swift.org - Welcome to Swift",deep_focus,focused
+"Oracle Java Documentation",deep_focus,focused
+"Microsoft Learn - Azure Fundamentals",deep_focus,focused
+"GCP Architecture Center | Google Cloud",deep_focus,focused
+"Terraform by HashiCorp",deep_focus,focused
+"Ansible Documentation",deep_focus,focused
+"Prometheus - Monitoring system & time series database",deep_focus,focused
+"Grafana Labs - Documentation",deep_focus,focused
+"Git - Book - Pro Git",deep_focus,focused
+"NPM Docs - npm install",deep_focus,focused
+"Yarn - Package Manager",deep_focus,focused
+"PyPI - The Python Package Index",deep_focus,focused
+"Maven Repository: Search/Browse/Explore",deep_focus,focused
+"RubyGems.org | your community gem host",deep_focus,focused
+"Packagist - The PHP Package Repository",deep_focus,focused
+"Composer - Dependency Manager for PHP",deep_focus,focused
+"Laravel - The PHP Framework For Web Artisans",deep_focus,focused
+"Ruby on Rails Guides",deep_focus,focused
+"Phoenix - Elixir Web Framework",deep_focus,focused
+"Express - Node.js web application framework",deep_focus,focused
+"FastAPI - Tiangolo",deep_focus,focused
+"Flask | The Python Micro Framework",deep_focus,focused
+"Unity User Manual 2021.3",deep_focus,focused
+"Unreal Engine 5 Documentation",deep_focus,focused
+"Godot Engine - Free and open source 2D and 3D game engine",deep_focus,focused
+"Blender 3.4 Reference Manual",deep_focus,focused
+"Maya Help | Autodesk",deep_focus,focused
+"AutoCAD 2023 Help",deep_focus,focused
+"PyCon 2022 Keynote - YouTube",focused,focused
+"GOTO 2019 • The Many Meanings of Event-Driven Architecture • Martin Fowler",focused,focused
+"TED Talks: How algorithms shape our world",focused,focused
+"AWS re:Invent 2022 - Keynote with Adam Selipsky",focused,focused
+"Google I/O 2023 - Keynote",focused,focused
+"Apple WWDC 2023 Event",focused,focused
+"React Conf 2021 - Keynote",focused,focused
+"Figma Config 2023",focused,focused
+"DEF CON 30 - YouTube",focused,focused
+"Black Hat USA 2022",focused,focused
+"Strata Data Conference - O'Reilly",focused,focused
+"KubeCon + CloudNativeCon Europe 2023",focused,focused
+"DockerCon 2022",focused,focused
+"QCon London 2023",focused,focused
+"Y Combinator Startup Class - Lecture 1",focused,focused
+"Lofi Girl - lofi hip hop radio - beats to relax/study to",focused,focused
+"Chillhop Radio - jazzy & lofi hip hop beats",focused,focused
+"Jazz Hop Café - YouTube",focused,focused
+"Synthwave Radio - 24/7 live - YouTube",focused,focused
+"lofi geek - chill beats - YouTube",focused,focused
+"Bootleg Boy - lofi radio - YouTube",focused,focused
+"Coffee Shop Radio ☕ - 24/7 lofi & jazzy hip-hop",focused,focused
+"Night Owl Radio - Focus Beats",focused,focused
+"Morning Coffee Lofi - YouTube",focused,focused
+"Programming Chill Beats - Spotify",focused,focused
+"(1) Notion – The all-in-one workspace",focused,focused
+"Trello - Engineering Board",focused,focused
+"Jira - Sprint 42 Board - Atlassian",focused,focused
+"Asana - Q3 Marketing Goals",focused,focused
+"Linear - Product Backlog",focused,focused
+"Todoist: The to do list to organize work & life",focused,focused
+"Evernote - Meeting Notes",focused,focused
+"Obsidian - My Brain Vault",focused,focused
+"Roam Research – A note-taking tool for networked thought",focused,focused
+"TickTick - My Tasks",focused,focused
+"Microsoft To Do - My Day",focused,focused
+"Google Calendar - Week of Oct 10",focused,focused
+"Clockify - Time Tracker",focused,focused
+"Toggl Track - Dashboard",focused,focused
+"RescueTime - Dashboard",focused,focused
+"Figma - Design System v2.0",focused,focused
+"Miro - Architecture Brainstorming Board",focused,focused
+"FigJam - Sprint Retrospective",focused,focused
+"Canva - Pitch Deck Presentation",focused,focused
+"Spline - 3D Design Tool",focused,focused
+"Adobe Creative Cloud - Assets",focused,focused
+"InVision - Web App Prototype",focused,focused
+"Sketch - Workspace",focused,focused
+"Framer - Interactive Design",focused,focused
+"Zeplin - Dashboard",focused,focused
+"GitHub - facebook/react: A declarative, efficient, and flexible JavaScript library",focused,focused
+"GitLab - DevOps Platform",focused,focused
+"Stack Overflow - Where Developers Learn, Share, & Build Careers",focused,focused
+"How to center a div? - Stack Overflow",focused,focused
+"Vercel - Dashboard",focused,focused
+"Netlify - Sites",focused,focused
+"Heroku - Dashboard",focused,focused
+"DigitalOcean - Control Panel",focused,focused
+"Render - Dashboard",focused,focused
+"Supabase - The Open Source Firebase Alternative",focused,focused
+"PlanetScale - Serverless MySQL",focused,focused
+"ViteJS/vite - Pull Requests",focused,focused
+"Issues · vercel/next.js · GitHub",focused,focused
+"Postman - API Platform",focused,focused
+"Insomnia - REST Client",focused,focused
+"Swagger UI - Petstore API",focused,focused
+"Datadog - Dashboard",focused,focused
+"New Relic - APM",focused,focused
+"Sentry - Error Tracking",focused,focused
+"PagerDuty - Incidents",focused,focused
+"Slack - #engineering channel",focused,focused
+"Discord - Reactiflux Server",focused,focused
+"Microsoft Teams - General Channel",focused,focused
+"Zoom - Personal Meeting Room",focused,focused
+"Google Meet - Daily Standup",focused,focused
+"Notion Calendar",focused,focused
+"Cron - Next-generation calendar",focused,focused
+"Mural - Team Collaboration",focused,focused
+"Basecamp - HQ",focused,focused
+"Airtable - Product Roadmap",focused,focused
+"The New York Times - Breaking News, US News, World News",neutral,neutral
+"BBC News - Home",neutral,neutral
+"CNN - Breaking News, Latest News and Videos",neutral,neutral
+"The Guardian - UK news, world news, sport",neutral,neutral
+"Reuters - Business & Financial News",neutral,neutral
+"NPR - National Public Radio",neutral,neutral
+"Al Jazeera - Breaking News, World News and Video from Al Jazeera",neutral,neutral
+"The Washington Post",neutral,neutral
+"Wall Street Journal - WSJ",neutral,neutral
+"Bloomberg - Markets",neutral,neutral
+"Hacker News",neutral,neutral
+"TechCrunch - Startup and Technology News",neutral,neutral
+"The Verge - Tech news and reviews",neutral,neutral
+"Wired - Tech, Culture, Science",neutral,neutral
+"Ars Technica",neutral,neutral
+"Engadget - Technology News",neutral,neutral
+"Mashable",neutral,neutral
+"Gizmodo",neutral,neutral
+"CNET - Product reviews and news",neutral,neutral
+"Forbes - Business News",neutral,neutral
+"Huberman Lab Podcast - YouTube",neutral,neutral
+"Lex Fridman Podcast - YouTube",neutral,neutral
+"The Joe Rogan Experience | Spotify",neutral,neutral
+"TED Radio Hour : NPR",neutral,neutral
+"How I Built This with Guy Raz",neutral,neutral
+"Stuff You Should Know | iHeart",neutral,neutral
+"Radiolab | WNYC Studios",neutral,neutral
+"Freakonomics Radio",neutral,neutral
+"Planet Money - NPR",neutral,neutral
+"Serial - This American Life",neutral,neutral
+"My Favorite Murder - Podcast",neutral,neutral
+"The Daily - The New York Times",neutral,neutral
+"Up First - NPR",neutral,neutral
+"SmartLess - Podcast",neutral,neutral
+"Armchair Expert with Dax Shepard",neutral,neutral
+"Conan O'Brien Needs A Friend",neutral,neutral
+"Reply All - Gimlet Media",neutral,neutral
+"Darknet Diaries - True stories from the dark side of the Internet",neutral,neutral
+"Hardcore History - Dan Carlin",neutral,neutral
+"99% Invisible",neutral,neutral
+"Wikipedia, the free encyclopedia",neutral,neutral
+"Albert Einstein - Wikipedia",neutral,neutral
+"World War II - Wikipedia",neutral,neutral
+"Quantum mechanics - Wikipedia",neutral,neutral
+"United States - Wikipedia",neutral,neutral
+"List of dogs - Wikipedia",neutral,neutral
+"Coffee - Wikipedia",neutral,neutral
+"Internet - Wikipedia",neutral,neutral
+"Artificial intelligence - Wikipedia",neutral,neutral
+"Roman Empire - Wikipedia",neutral,neutral
+"weather - Google Search",neutral,neutral
+"how many ounces in a cup - Google Search",neutral,neutral
+"translate - Google Search",neutral,neutral
+"calculator - Google Search",neutral,neutral
+"timer 10 minutes - Google Search",neutral,neutral
+"currency converter - Google Search",neutral,neutral
+"time in london - Google Search",neutral,neutral
+"speed test - Google Search",neutral,neutral
+"dictionary - Google Search",neutral,neutral
+"restaurants near me - Google Search",neutral,neutral
+"Directions to Airport - Google Maps",neutral,neutral
+"Google Flights",neutral,neutral
+"Booking.com - Official site",neutral,neutral
+"Airbnb - Vacation Rentals",neutral,neutral
+"Zillow - Real Estate",neutral,neutral
+"Yelp - Restaurant Reviews",neutral,neutral
+"Tripadvisor - Reviews",neutral,neutral
+"Expedia - Travel",neutral,neutral
+"Kayak - Flights",neutral,neutral
+"Uber - Request a ride",neutral,neutral
+"Taylor Swift - Anti-Hero (Official Music Video)",entertainment,distracted
+"The Weeknd - Blinding Lights (Official Video)",entertainment,distracted
+"Ed Sheeran - Shape of You (Official Music Video)",entertainment,distracted
+"Billie Eilish - bad guy",entertainment,distracted
+"Drake - Hotline Bling",entertainment,distracted
+"Eminem - Lose Yourself",entertainment,distracted
+"BTS (방탄소년단) 'Dynamite' Official MV",entertainment,distracted
+"BLACKPINK - 'How You Like That' M/V",entertainment,distracted
+"Adele - Hello",entertainment,distracted
+"Mark Ronson - Uptown Funk (Official Video) ft. Bruno Mars",entertainment,distracted
+"Maroon 5 - Girls Like You ft. Cardi B",entertainment,distracted
+"Katy Perry - Roar (Official)",entertainment,distracted
+"Justin Bieber - Sorry (PURPOSE : The Movement)",entertainment,distracted
+"Luis Fonsi - Despacito ft. Daddy Yankee",entertainment,distracted
+"PSY - GANGNAM STYLE(강남스타일) M/V",entertainment,distracted
+"Shakira - Waka Waka (This Time for Africa)",entertainment,distracted
+"Coldplay - Yellow (Official Video)",entertainment,distracted
+"Imagine Dragons - Believer",entertainment,distracted
+"Queen - Bohemian Rhapsody (Official Video Remastered)",entertainment,distracted
+"Nirvana - Smells Like Teen Spirit (Official Music Video)",entertainment,distracted
+"A Day in the Life of a Software Engineer - YouTube",entertainment,distracted
+"My Morning Routine 2023 - YouTube",entertainment,distracted
+"Traveling to Japan for the First Time!",entertainment,distracted
+"I Spent 50 Hours In Solitary Confinement - MrBeast",entertainment,distracted
+"Trying Weird Japanese Snacks - YouTube",entertainment,distracted
+"Van Life Tour: Our Cozy Tiny Home on Wheels",entertainment,distracted
+"We Bought A House! - Vlog",entertainment,distracted
+"What I Eat in a Day (Healthy & Realistic)",entertainment,distracted
+"Day in the Life of a College Student",entertainment,distracted
+"I Survived 100 Days in Minecraft - YouTube",entertainment,distracted
+"VLOG: Weekend in NYC!",entertainment,distracted
+"Making a giant pizza - YouTube",entertainment,distracted
+"Surprising my best friend with a car - David Dobrik",entertainment,distracted
+"My Skincare Routine - YouTube",entertainment,distracted
+"Room Makeover 2023 | Pinterest Inspired",entertainment,distracted
+"Behind the scenes of our new video",entertainment,distracted
+"Q&A - Answering your assumptions about me",entertainment,distracted
+"I Tried The 75 Hard Challenge",entertainment,distracted
+"Living alone diaries - YouTube",entertainment,distracted
+"My minimalist apartment tour",entertainment,distracted
+"iPhone 15 Pro Review: The Truth - MKBHD",entertainment,distracted
+"Unboxing the NEW MacBook Pro M3 Max",entertainment,distracted
+"Is the iPad Pro worth it in 2023?",entertainment,distracted
+"Building the Ultimate Desk Setup",entertainment,distracted
+"Samsung Galaxy S23 Ultra Unboxing",entertainment,distracted
+"Testing cheap vs expensive tech - iJustine",entertainment,distracted
+"Sony A7IV Review - YouTube",entertainment,distracted
+"Unboxing mystery boxes from the dark web",entertainment,distracted
+"The Best Headphones of 2023",entertainment,distracted
+"Building a $5000 Custom PC",entertainment,distracted
+"I bought every Apple product in the store",entertainment,distracted
+"Reviewing the worst rated products on Amazon",entertainment,distracted
+"Tesla Model 3 Highland - Full Review",entertainment,distracted
+"Mechanical Keyboard ASMR Unboxing",entertainment,distracted
+"PlayStation 5 Unboxing - YouTube",entertainment,distracted
+"Nintendo Switch OLED Review",entertainment,distracted
+"Steam Deck OLED Unboxing and Gameplay",entertainment,distracted
+"GoPro Hero 12 Black Review",entertainment,distracted
+"DJI Mini 3 Pro Drone Unboxing",entertainment,distracted
+"Dyson Airwrap Unboxing & Review",entertainment,distracted
+"Gordon Ramsay Cooks The Perfect Steak",entertainment,distracted
+"Binging with Babish: Ratatouille (Confit Byaldi)",entertainment,distracted
+"10 Easy Dinners Ready In 15 Minutes",entertainment,distracted
+"How To Make Sourdough Bread Masterclass",entertainment,distracted
+"Joshua Weissman - Making The Best Burger",entertainment,distracted
+"15 Minute Home Workout - No Equipment",entertainment,distracted
+"Yoga For Beginners - 20 Minute Practice",entertainment,distracted
+"Chloe Ting - 2 Week Shred Challenge",entertainment,distracted
+"My Fitness Journey - 1 Year Transformation",entertainment,distracted
+"Gymshark Try-On Haul 2023",entertainment,distracted
+"Zara Fall Haul & Try On",entertainment,distracted
+"Thrift Flip - Turning old clothes into new",entertainment,distracted
+"Interior Design Trends 2023",entertainment,distracted
+"Organize my kitchen with me",entertainment,distracted
+"Decluttering my closet - Marie Kondo method",entertainment,distracted
+"DIY Home Decor Ideas",entertainment,distracted
+"How to propagate houseplants",entertainment,distracted
+"Urban Gardening Tour",entertainment,distracted
+"Gamer Muscle - Sim Racing Setup Tour",entertainment,distracted
+"Sneaker Collection 2023",entertainment,distracted
+"Twitch - xQc",distracted,distracted
+"Twitch - KaiCenat",distracted,distracted
+"Twitch - Tarik",distracted,distracted
+"Twitch - ibai",distracted,distracted
+"Twitch - HasanAbi",distracted,distracted
+"Twitch - VALORANT",distracted,distracted
+"Twitch - League of Legends",distracted,distracted
+"Twitch - Counter-Strike",distracted,distracted
+"Shroud plays Valorant - Twitch",distracted,distracted
+"Ninja Fortnite Stream - YouTube",distracted,distracted
+"IShowSpeed Live Stream - YouTube",distracted,distracted
+"DrDisrespect LIVE - YouTube",distracted,distracted
+"PewDiePie - Minecraft Part 1",distracted,distracted
+"Markiplier - Five Nights at Freddy's",distracted,distracted
+"Jacksepticeye - Happy Wheels",distracted,distracted
+"GameGrumps - Mario Maker",distracted,distracted
+"Elden Ring Gameplay Walkthrough Part 1",distracted,distracted
+"GTA 6 Trailer Reaction - YouTube",distracted,distracted
+"Among Us Funny Moments - YouTube",distracted,distracted
+"Rocket League Highlights",distracted,distracted
+"r/dankmemes - Reddit",distracted,distracted
+"r/funny - Reddit",distracted,distracted
+"r/memes - Reddit",distracted,distracted
+"r/me_irl - Reddit",distracted,distracted
+"r/Unexpected - Reddit",distracted,distracted
+"9GAG: Go Fun The World",distracted,distracted
+"Know Your Meme",distracted,distracted
+"Imgur: The magic of the Internet",distracted,distracted
+"Funny cat compilation - YouTube",distracted,distracted
+"Try not to laugh challenge - YouTube",distracted,distracted
+"FailArmy - Epic Fails",distracted,distracted
+"TikTok - Make Your Day",distracted,distracted
+"TikTok - @charlidamelio",distracted,distracted
+"TikTok - @khaby.lame",distracted,distracted
+"Instagram",distracted,distracted
+"Instagram Reels",distracted,distracted
+"X / Twitter",distracted,distracted
+"Home / X",distracted,distracted
+"Facebook - Log In or Sign Up",distracted,distracted
+"Facebook Watch",distracted,distracted
+"Snapchat",distracted,distracted
+"Pinterest",distracted,distracted
+"Tumblr",distracted,distracted
+"Reddit - Dive into anything",distracted,distracted
+"r/AskReddit - Reddit",distracted,distracted
+"r/mildlyinteresting - Reddit",distracted,distracted
+"YouTube Shorts - Funny Prank",distracted,distracted
+"YouTube Shorts - Magic Trick",distracted,distracted
+"YouTube Shorts - satisfying video",distracted,distracted
+"YouTube Shorts - street food",distracted,distracted
+"Netflix - Browse",distracted,distracted
+"Watch Stranger Things | Netflix Official Site",distracted,distracted
+"Hulu - Watch TV Shows & Movies",distracted,distracted
+"Disney+ | Stream your favorite stories",distracted,distracted
+"Max - HBO Max",distracted,distracted
+"Prime Video: Home",distracted,distracted
+"Peacock: Stream TV and Movies",distracted,distracted
+"Paramount+ - Stream Live TV, Movies, Originals",distracted,distracted
+"Love Is Blind | Netflix Official Site",distracted,distracted
+"The Kardashians | Hulu",distracted,distracted
+"Bravo TV Official Site",distracted,distracted
+"RuPaul's Drag Race - YouTube",distracted,distracted
+"Kitchen Nightmares - Best Moments",distracted,distracted
+"90 Day Fiancé - TLC",distracted,distracted
+"Amazon.com. Spend less. Smile more.",distracted,distracted
+"Amazon.com: Today's Deals",distracted,distracted
+"Amazon.com Shopping Cart",distracted,distracted
+"Electronics, Cars, Fashion, Collectibles & More | eBay",distracted,distracted
+"ASOS | Online Shopping for the Latest Clothes & Fashion",distracted,distracted
+"ZARA United States | New Collection Online",distracted,distracted
+"H&M - Online Fashion, Homeware & Kids Clothes",distracted,distracted
+"SHEIN - Women's Clothing, Women's Fashion",distracted,distracted
+"Etsy - Shop for handmade, vintage, custom, and unique gifts",distracted,distracted
+"StockX: Sneakers, Streetwear, Trading Cards, Handbags, Watches",distracted,distracted
+"Best Buy | Official Online Store",distracted,distracted
+"Target : Expect More. Pay Less.",distracted,distracted
+"Walmart.com | Save Money. Live Better.",distracted,distracted
+"Apple Store Online - Apple",distracted,distracted
+"IKEA - Furniture and Home Furnishings",distracted,distracted
+"Wayfair.com - Online Home Store",distracted,distracted
+"Sephora ≡ Makeup, Skincare, Fragrance, Hair & Beauty",distracted,distracted
+"Ulta Beauty - Cosmetics, Fragrance, Salon and Beauty Gifts",distracted,distracted
+"Nike. Just Do It. Nike.com",distracted,distracted
+"adidas Official Website | Sporting Goods",distracted,distracted

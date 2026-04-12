@@ -1,0 +1,162 @@
+{
+	"info": {
+		"name": "FocusBuddy API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "1. Auth",
+			"item": [
+				{
+					"name": "Register User",
+					"request": {
+						"method": "POST",
+						"header": [
+							{ "key": "Content-Type", "value": "application/json" }
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"name\": \"Test User\",\n  \"email\": \"test@example.com\",\n  \"password\": \"password123\"\n}"
+						},
+						"url": { "raw": "{{base_url}}/api/auth/register", "host": ["{{base_url}}"], "path": ["api", "auth", "register"] }
+					}
+				},
+				{
+					"name": "Login User",
+					"request": {
+						"method": "POST",
+						"header": [
+							{ "key": "Content-Type", "value": "application/json" }
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"email\": \"test@example.com\",\n  \"password\": \"password123\"\n}"
+						},
+						"url": { "raw": "{{base_url}}/api/auth/login", "host": ["{{base_url}}"], "path": ["api", "auth", "login"] }
+					}
+				}
+			]
+		},
+		{
+			"name": "2. tracking",
+			"item": [
+				{
+					"name": "Track Activity (Focused)",
+					"request": {
+						"method": "POST",
+						"header": [
+							{ "key": "Content-Type", "value": "application/json" },
+							{ "key": "Authorization", "value": "Bearer {{jwt_token}}" }
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"url\": \"https://github.com/focusbuddy/docs\",\n  \"title\": \"Github Tutorial\",\n  \"timeSpent\": 120\n}"
+						},
+						"url": { "raw": "{{base_url}}/api/track", "host": ["{{base_url}}"], "path": ["api", "track"] }
+					}
+				},
+				{
+					"name": "Track Activity (Distracted)",
+					"request": {
+						"method": "POST",
+						"header": [
+							{ "key": "Content-Type", "value": "application/json" },
+							{ "key": "Authorization", "value": "Bearer {{jwt_token}}" }
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"url\": \"https://youtube.com/watch?v=123\",\n  \"title\": \"Funny Cat Video - YouTube\",\n  \"timeSpent\": 300\n}"
+						},
+						"url": { "raw": "{{base_url}}/api/track", "host": ["{{base_url}}"], "path": ["api", "track"] }
+					}
+				}
+			]
+		},
+		{
+			"name": "3. Sessions",
+			"item": [
+				{
+					"name": "Start Session",
+					"request": {
+						"method": "POST",
+						"header": [
+							{ "key": "Authorization", "value": "Bearer {{jwt_token}}" }
+						],
+						"url": { "raw": "{{base_url}}/api/session/start", "host": ["{{base_url}}"], "path": ["api", "session", "start"] }
+					}
+				},
+				{
+					"name": "Stop Session",
+					"request": {
+						"method": "POST",
+						"header": [
+							{ "key": "Content-Type", "value": "application/json" },
+							{ "key": "Authorization", "value": "Bearer {{jwt_token}}" }
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"sessionId\": \"YOUR_SESSION_ID_HERE\",\n  \"totalTime\": 3600,\n  \"focusedTime\": 3000,\n  \"distractedTime\": 600\n}"
+						},
+						"url": { "raw": "{{base_url}}/api/session/stop", "host": ["{{base_url}}"], "path": ["api", "session", "stop"] }
+					}
+				}
+			]
+		},
+		{
+			"name": "4. Analytics Dashboard",
+			"item": [
+				{
+					"name": "Dashboard Today",
+					"request": {
+						"method": "GET",
+						"header": [
+							{ "key": "Authorization", "value": "Bearer {{jwt_token}}" }
+						],
+						"url": { "raw": "{{base_url}}/api/dashboard/today", "host": ["{{base_url}}"], "path": ["api", "dashboard", "today"] }
+					}
+				},
+				{
+					"name": "Dashboard Weekly",
+					"request": {
+						"method": "GET",
+						"header": [
+							{ "key": "Authorization", "value": "Bearer {{jwt_token}}" }
+						],
+						"url": { "raw": "{{base_url}}/api/dashboard/weekly", "host": ["{{base_url}}"], "path": ["api", "dashboard", "weekly"] }
+					}
+				},
+				{
+					"name": "Dashboard Websites",
+					"request": {
+						"method": "GET",
+						"header": [
+							{ "key": "Authorization", "value": "Bearer {{jwt_token}}" }
+						],
+						"url": { "raw": "{{base_url}}/api/dashboard/websites", "host": ["{{base_url}}"], "path": ["api", "dashboard", "websites"] }
+					}
+				},
+				{
+					"name": "Sessions List",
+					"request": {
+						"method": "GET",
+						"header": [
+							{ "key": "Authorization", "value": "Bearer {{jwt_token}}" }
+						],
+						"url": { "raw": "{{base_url}}/api/sessions", "host": ["{{base_url}}"], "path": ["api", "sessions"] }
+					}
+				}
+			]
+		}
+	],
+	"variable": [
+		{
+			"key": "base_url",
+			"value": "http://localhost:5000"
+		},
+		{
+			"key": "jwt_token",
+			"value": "REPLACE_WITH_TOKEN_FROM_LOGIN",
+			"type": "string"
+		}
+	]
+}

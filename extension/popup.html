@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FocusBuddy</title>
+  <link rel="stylesheet" href="popup.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <h1>FocusBuddy</h1>
+      <div class="status-indicator">
+        <span class="dot" id="statusDot"></span>
+        <span id="statusText">Paused</span>
+      </div>
+    </header>
+
+    <hr class="divider">
+
+    <section class="auth-warning hidden" id="authWarning">
+      Sign in required. Open the dashboard and log in to sync extension tracking.
+    </section>
+
+    <!-- Session Timer -->
+    <section class="timer-section block">
+      <div class="time-display" id="sessionTimer">00:00:00</div>
+      <div class="controls">
+        <button id="btnStart" class="btn primary">Start</button>
+        <button id="btnPause" class="btn secondary">Pause</button>
+        <button id="btnStop" class="btn danger">Stop</button>
+      </div>
+    </section>
+
+    <!-- Current Activity -->
+    <section class="activity-section block">
+      <div class="activity-label">Current Site</div>
+      <div class="activity-domain" id="currentDomain">No Active Site</div>
+      <div class="site-status" id="siteStatus">Focused</div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- Today's Stats -->
+    <section class="stats-section block" id="statsSection">
+      <div class="stats-row">
+        <span class="stat-focused">⚡ Focused: <span id="statFocusedTime">0m</span></span>
+        <span class="stat-distracted">⚠ Distracted: <span id="statDistractedTime">0m</span></span>
+      </div>
+      <div class="focus-score-container">
+        <div class="focus-score-text">Focus Score: <span id="focusScoreText">0%</span></div>
+        <div class="progress-bar-bg">
+          <div class="progress-bar-fill" id="focusScoreBar"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Alerts -->
+    <section class="alerts-section" id="alertsSection">
+      <!-- Dynamic alerts will appear here -->
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <button id="btnDashboard" class="text-btn">Open Dashboard</button>
+      <label class="toggle-container">
+        Tracking
+        <input type="checkbox" id="toggleTracking">
+        <span class="slider"></span>
+      </label>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
