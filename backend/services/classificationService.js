@@ -1,6 +1,6 @@
 const axios = require('axios');
 const { classifyYouTubeContent } = require('./groqService');
-const ML_BASE = 'http://localhost:8000';
+const ML_BASE = process.env.ML_API_URL || 'http://localhost:8000';
 
 const mlHealth = {
   healthy: false,

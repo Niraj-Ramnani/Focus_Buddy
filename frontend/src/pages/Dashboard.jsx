@@ -368,7 +368,8 @@ export default function Dashboard() {
         @keyframes fadeOut { from {opacity:1; transform: translateY(0)} to {opacity:0; transform: translateY(-4px)} }
       `}</style>
 
-      <main className="app-main pt-24 px-8 pb-12 min-h-screen">
+      <main className="app-main pt-24 px-6 md:px-10 pb-12 min-h-screen">
+        <div className="max-w-[1600px] mx-auto">
         <header className="mb-6 flex flex-col md:flex-row justify-between md:items-end gap-5">
           <div>
             <h2 className="text-[32px] leading-tight font-bold tracking-tight text-on-surface mb-2">Deep Focus Overview</h2>
@@ -622,6 +623,7 @@ export default function Dashboard() {
               </table>
             </div>
           </div>
+        </div>
         </div>
       </main>
       <Footer />

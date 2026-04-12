@@ -494,15 +494,15 @@ export default function Settings() {
                 <div className="mt-8 rounded-2xl p-[1px] bg-gradient-to-r from-[#2563EB] to-[#7C3AED] relative">
                   <div className="absolute -top-3 right-3 bg-[#0f172a] text-[10px] font-black px-2 py-1 rounded-lg border border-slate-700">✦ PREMIUM</div>
                   <div className="bg-[#151b2d] rounded-2xl p-6 relative overflow-hidden">
-                  <div className="relative z-10 w-2/3">
-                    <h4 className="text-base font-bold mb-2">Unlock AI-powered productivity</h4>
-                    <p className="text-xs text-slate-400 mb-0">Get access to personalized insights and automated tracking.</p>
-                  </div>
-                  <div className="absolute right-0 top-0 bottom-0 w-1/2 flex items-center justify-center opacity-40">
-                    <div className="text-[10px] font-black text-sky-400/50 blur-[1px] transform rotate-[-5deg]">You are 30% more productive than last week</div>
+                    <div className="relative z-10 w-2/3">
+                      <h4 className="text-base font-bold mb-2">Unlock AI-powered productivity</h4>
+                      <p className="text-xs text-slate-400 mb-0">Get access to personalized insights and automated tracking.</p>
+                    </div>
+                    <div className="absolute right-0 top-0 bottom-0 w-1/2 flex items-center justify-center opacity-40">
+                      <div className="text-[10px] font-black text-sky-400/50 blur-[1px] transform rotate-[-5deg]">You are 30% more productive than last week</div>
+                    </div>
                   </div>
                 </div>
-              </div>
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -722,6 +722,7 @@ export default function Settings() {
             </div>
           </div>
         </div>
+
         <div className={`fixed left-1/2 -translate-x-1/2 bottom-6 z-50 transition-all duration-300 ${isDirty ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0 pointer-events-none'}`}>
           <div className="w-[min(560px,92vw)] bg-[#1e293b] border border-[#334155] rounded-2xl px-5 py-4 flex items-center justify-between shadow-2xl">
             <div className="text-sm font-semibold text-slate-200 flex items-center gap-2">
@@ -741,6 +742,7 @@ export default function Settings() {
             </div>
           </div>
         </div>
+
         {premiumModal && (
           <div className="fixed inset-0 z-[70] bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
             <div className="w-full max-w-md rounded-2xl bg-[#1e293b] border border-blue-500/30 p-6 text-white">
