@@ -1,7 +1,7 @@
 const API_BASE = 'http://localhost:5000/api';
-let distractedMinutes = 0;
+let distractedSeconds = 0;
 let lastClassification = null;
-let focusedMinutes = 0;
+let focusedSeconds = 0;
 let lastNotificationTime = 0;
 const sentMilestones = new Set();
 
@@ -266,17 +266,18 @@ const checkScreenFreezeTrigger = async () => {
   lastClassification = classification;
 
   if (classification === 'distracted') {
-    distractedMinutes += 1;
-    focusedMinutes = 0;
+    distractedSeconds += 5;
+    focusedSeconds = 0;
   } else if (classification === 'focused') {
-    distractedMinutes = 0;
-    focusedMinutes += 1;
+    distractedSeconds = 0;
+    focusedSeconds += 5;
+    const focusedMins = Math.floor(focusedSeconds / 60);
     [25, 50, 90].forEach((milestone) => {
-      if (focusedMinutes === milestone && !sentMilestones.has(milestone)) {
+      if (focusedMins >= milestone && !sentMilestones.has(milestone)) {
         sentMilestones.add(milestone);
         isPremium().then((premium) => {
           if (premium) {
-            sendNotification('focus_milestone', { minutes: focusedMinutes });
+            sendNotification('focus_milestone', { minutes: milestone });
           }
         });
       }
@@ -289,14 +290,18 @@ const checkScreenFreezeTrigger = async () => {
   const user = await getStoredUser();
   const premium = user?.plan === 'premium';
 
+  const triggerVal = Number(sf.triggerValue ?? sf.triggerAfterMinutes ?? 10);
+  const isSeconds = sf.triggerUnit === 'seconds';
+  const thresholdSeconds = isSeconds ? triggerVal : triggerVal * 60;
+
   if (
     premium &&
     sf.enabled === true &&
-    Number(sf.triggerAfterMinutes || 0) > 0 &&
-    distractedMinutes >= Number(sf.triggerAfterMinutes)
+    triggerVal > 0 &&
+    distractedSeconds >= thresholdSeconds
   ) {
     await triggerScreenFreeze(sf);
-    distractedMinutes = 0;
+    distractedSeconds = 0;
   }
 
   if (
@@ -318,7 +323,7 @@ const checkScreenFreezeTrigger = async () => {
       }
       sendNotification('distraction_alert', {
         domain,
-        minutes: distractedMinutes
+        minutes: Math.floor(distractedSeconds / 60) || 1
       });
       lastNotificationTime = now;
     }
@@ -549,7 +554,7 @@ setInterval(async () => {
 // Every 10s, re-sync elapsed time + state from backend (catches dashboard-initiated sessions)
 setInterval(syncSessionFromBackend, 10000);
 setInterval(fetchAndStoreSettings, 5 * 60 * 1000);
-setInterval(checkScreenFreezeTrigger, 60 * 1000);
+setInterval(checkScreenFreezeTrigger, 5 * 1000);
 
 chrome.runtime.onInstalled.addListener(async () => {
   try {
@@ -719,8 +724,8 @@ chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
       state.tabSwitchCount = 0;
       state.currentTab = null;
       state.tabStartTime = 0;
-      distractedMinutes = 0;
-      focusedMinutes = 0;
+      distractedSeconds = 0;
+      focusedSeconds = 0;
       sentMilestones.clear();
       chrome.storage.local.set({ isTracking: false, isPaused: false, sessionId: null, sessionTime: 0, tabSwitchCount: 0 });
       broadcastState();

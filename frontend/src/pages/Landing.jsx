@@ -1,6 +1,13 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useTheme } from '../context/ThemeContext';
+import activitytrackingImg from '../assets/activitytracking.png';
+import focusanalyticsImg from '../assets/focusanalytics.png';
+import AIinsightImg from '../assets/AIinsight.png';
+import screenfreezeImg from '../assets/screenfreeze.png';
+import installExtImg from '../assets/installextension.png';
+import trackAutoImg from '../assets/trackautomamticaly.png';
+import getInsightsImg from '../assets/getAIinsight.png';
 
 const CHROME_STORE_URL = 'https://chrome.google.com/webstore';
 
@@ -179,7 +186,7 @@ export default function Landing() {
             </Reveal>
             <div className="mt-6">
               <div style={{ color: '#F59E0B' }}>★★★★★</div>
-              <div className="text-xs" style={{ color: 'var(--text-muted)' }}>Trusted by 2,000+ students & remote workers</div>
+              <div className="text-xs" style={{ color: 'var(--text-muted)' }}>Trusted by 100+ students & remote workers</div>
             </div>
 
             <Reveal delay={280} className="mt-16 relative max-w-5xl mx-auto">
@@ -247,18 +254,24 @@ export default function Landing() {
           </div>
           <div className="max-w-4xl mx-auto mt-16 grid md:grid-cols-2 gap-6">
             {[
-              ['Activity Tracking', 'Passive logging of every second spent on work vs. distraction. Zero manual entry required.', 'CHROME EXTENSION', '#2563EB'],
-              ['Focus Analytics', 'See trends, streaks, and breakdowns with clean weekly insight.', 'REAL-TIME DATA', '#16A34A'],
-              ['AI Insights', 'Actionable recommendations generated from your behavior patterns.', 'GROQ POWERED', '#7C3AED'],
-              ['Screen Freeze', 'Force reset mode when distractions run too long.', 'PREMIUM', '#EA580C']
-            ].map(([title, body, tag, color], i) => (
+              { title: 'Activity Tracking', body: 'Passive logging of every second spent on work vs. distraction. Zero manual entry required.', tag: 'CHROME EXTENSION', color: '#2563EB', img: activitytrackingImg },
+              { title: 'Focus Analytics', body: 'See trends, streaks, and breakdowns with clean weekly insight.', tag: 'REAL-TIME DATA', color: '#16A34A', img: focusanalyticsImg },
+              { title: 'AI Insights', body: 'Actionable recommendations generated from your behavior patterns.', tag: 'GROQ POWERED', color: '#7C3AED', img: AIinsightImg, isNew: true },
+              { title: 'Screen Freeze', body: 'Force reset mode when distractions run too long.', tag: 'PREMIUM', color: '#EA580C', img: screenfreezeImg }
+            ].map(({ title, body, tag, color, img, isNew }, i) => (
               <Reveal key={title} delay={i * 100}>
-                <div className="rounded-2xl border p-7 transition-all hover:-translate-y-1" style={{ background: 'var(--bg-card)', borderColor: 'var(--border)' }}>
-                  {title === 'AI Insights' && <span className="float-right text-[10px] px-2 py-0.5 rounded bg-violet-600 text-white">NEW</span>}
-                  <div className="w-11 h-11 rounded-xl mb-4 flex items-center justify-center" style={{ background: 'color-mix(in srgb, white 80%, transparent)', color }}>{title === 'Activity Tracking' ? '📊' : title === 'Focus Analytics' ? '📈' : title === 'AI Insights' ? '🧠' : '❄️'}</div>
-                  <h3 className="text-lg font-semibold">{title}</h3>
-                  <p className="mt-2 text-sm leading-6" style={{ color: 'var(--text-secondary)' }}>{body}</p>
-                  <span className="inline-block mt-4 text-[11px] px-3 py-1 rounded-full" style={{ color, background: 'color-mix(in srgb, var(--accent) 10%, transparent)' }}>{tag}</span>
+                <div className="group rounded-2xl border overflow-hidden transition-all hover:-translate-y-1 hover:shadow-xl" style={{ background: 'var(--bg-card)', borderColor: 'var(--border)' }}>
+                  <div className="relative h-48 overflow-hidden bg-white flex items-center justify-center p-6 border-b" style={{ borderColor: 'var(--border)' }}>
+                    <img src={img} alt={title} className="max-h-full w-auto object-contain transition-transform duration-500 group-hover:scale-105" />
+                    {isNew && <span className="absolute top-4 right-4 text-[10px] px-2 py-0.5 rounded bg-violet-600 text-white font-bold tracking-wider">NEW</span>}
+                  </div>
+                  <div className="p-7">
+                    <h3 className="text-lg font-semibold">{title}</h3>
+                    <p className="mt-2 text-sm leading-6" style={{ color: 'var(--text-secondary)' }}>{body}</p>
+                    <div className="mt-5 flex items-center justify-between">
+                      <span className="inline-block text-[10px] font-bold tracking-widest px-3 py-1 rounded-full uppercase" style={{ color, background: `color-mix(in srgb, ${color} 10%, transparent)` }}>{tag}</span>
+                    </div>
+                  </div>
                 </div>
               </Reveal>
             ))}
@@ -272,16 +285,18 @@ export default function Landing() {
             <div className="hidden lg:block mt-10 border-t-2 border-dashed" style={{ borderColor: 'var(--border)' }} />
             <div className="mt-8 grid lg:grid-cols-3 gap-8">
               {[
-                ['01', 'Install Extension', 'One click from the Chrome Web Store. Works on Chrome, Brave, and Edge.', '☁️'],
-                ['02', 'Track Automatically', 'Browse normally. FocusBuddy categorizes focused and distracted activity.', '👁️'],
-                ['03', 'Get AI Insights', 'Open dashboard for patterns, suggestions, and weekly reports.', '✨']
-              ].map(([n, t, b, icon]) => (
+                ['01', 'Install Extension', 'One click from the Chrome Web Store. Works on Chrome, Brave, and Edge.', installExtImg],
+                ['02', 'Track Automatically', 'Browse normally. FocusBuddy categorizes focused and distracted activity.', trackAutoImg],
+                ['03', 'Get AI Insights', 'Open dashboard for patterns, suggestions, and weekly reports.', getInsightsImg]
+              ].map(([n, t, b, img]) => (
                 <Reveal key={t}>
-                  <div className="text-center max-w-sm mx-auto">
-                    <div className="w-13 h-13 mx-auto rounded-full border-2 flex items-center justify-center text-xl font-bold" style={{ borderColor: 'var(--accent)', color: 'var(--accent)' }}>{n}</div>
-                    <div className="text-3xl mt-3">{icon}</div>
-                    <h3 className="mt-3 text-lg font-semibold">{t}</h3>
-                    <p className="mt-2 text-sm" style={{ color: 'var(--text-secondary)' }}>{b}</p>
+                  <div className="text-center max-w-sm mx-auto group">
+                    <div className="w-13 h-13 mx-auto rounded-full border-2 flex items-center justify-center text-xl font-bold transition-all duration-300 group-hover:bg-blue-600 group-hover:text-white group-hover:border-blue-600" style={{ borderColor: 'var(--accent)', color: 'var(--accent)' }}>{n}</div>
+                    <div className="mt-6 relative h-40 flex items-center justify-center bg-white/50 rounded-2xl p-4 border border-transparent transition-all group-hover:border-blue-100 group-hover:shadow-sm">
+                      <img src={img} alt={t} className="max-h-full w-auto object-contain transition-transform duration-500 group-hover:scale-105" />
+                    </div>
+                    <h3 className="mt-6 text-xl font-bold">{t}</h3>
+                    <p className="mt-2 text-sm leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{b}</p>
                   </div>
                 </Reveal>
               ))}
@@ -322,7 +337,7 @@ export default function Landing() {
 
         <section className="py-16 border-y" style={{ background: 'var(--bg-secondary)', borderColor: 'var(--border)' }}>
           <div className="max-w-6xl mx-auto px-4 sm:px-6 grid sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x" style={{ borderColor: 'var(--border)' }}>
-            <CountStat value={2000} suffix="+" label="Active Users" />
+            <CountStat value={100} suffix="+" label="Active Users" />
             <CountStat value={48} suffix="h" label="Avg Focus Recovered/Month" />
             <CountStat value={87} suffix="%" label="Report Better Productivity" />
             <CountStat value={4.9} suffix=" ★" label="Average Rating" />

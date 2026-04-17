@@ -30,9 +30,18 @@ const userSchema = new mongoose.Schema({
     },
     screenFreeze: {
       enabled: { type: Boolean, default: false },
-      triggerAfterMinutes: {
+      triggerAfterMinutes: { // Kept for backward compatibility
         type: Number,
         default: 10
+      },
+      triggerValue: {
+        type: Number,
+        default: 10
+      },
+      triggerUnit: {
+        type: String,
+        enum: ['minutes', 'seconds'],
+        default: 'minutes'
       },
       duration: {
         type: String,

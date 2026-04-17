@@ -124,9 +124,19 @@ export default function Analytics() {
         focusScore: `${weekFocusPct}%`
       };
       const insightsArray = aiInsights?.aiInsights?.insights || [];
+      const siteUsageData = websites.slice(0, 15).map(s => ({
+        domain: s.domain,
+        timeSpent: fmtDuration(s.timeSpent),
+        classification: s.classification === 'focused' ? 'Productive' : 'Distracted'
+      }));
       const res = await authFetch('/api/mail/report', {
         method: 'POST',
-        body: JSON.stringify({ period, summary, aiInsights: insightsArray })
+        body: JSON.stringify({ 
+          period, 
+          summary, 
+          aiInsights: insightsArray,
+          siteUsage: siteUsageData 
+        })
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(data.message || 'Failed to send report');

@@ -20,7 +20,14 @@ export default function TopNavBar() {
   ];
 
   return (
-    <header className="fixed top-0 right-0 w-full md:w-[calc(100%-15rem)] app-topbar z-40 flex items-center justify-end px-6 md:px-8 h-[76px] backdrop-blur-md" style={{ backgroundColor: 'var(--color-bg)', borderBottom: '1px solid var(--color-border-faint)' }}>
+    <header 
+      className="fixed top-0 right-0 z-40 flex items-center justify-end px-6 md:px-8 h-[76px] backdrop-blur-md transition-all duration-300" 
+      style={{ 
+        backgroundColor: 'var(--color-bg)', 
+        borderBottom: '1px solid var(--color-border-faint)',
+        width: 'calc(100% - var(--sidebar-width, 15rem))',
+      }}
+    >
       <div className="flex items-center gap-6">
         {/* Notification Bell */}
         <div className="relative">

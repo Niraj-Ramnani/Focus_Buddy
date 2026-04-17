@@ -16,9 +16,10 @@ const DEFAULT_SETTINGS = {
   },
   screenFreeze: {
     enabled: false,
-    triggerAfterMinutes: 10,
+    triggerValue: 10,
+    triggerUnit: 'minutes',
     duration: '30s',
-    allowSkip: false
+    allowSkip: false,
   },
   focusSession: {
     duration: 25,
@@ -284,7 +285,7 @@ export default function Settings() {
   }
 
   return (
-    <div className="settings-page bg-theme text-on-surface min-h-screen flex app-shell relative overflow-x-hidden">
+    <div className="settings-page bg-theme text-on-surface min-h-screen app-shell relative">
       <Sidebar />
       <TopNavBar />
       <main className="app-main pt-24 px-6 md:px-10 pb-12 min-h-screen">
@@ -585,17 +586,28 @@ export default function Settings() {
                       <label className="text-[10px] font-black text-slate-500 tracking-widest uppercase block mb-3">Trigger Condition</label>
                       <div className="flex items-center justify-between">
                         <span className="text-[11px] text-slate-400">After</span>
-                        <div className="w-12 h-10 bg-slate-800 rounded-lg flex items-center justify-center border border-slate-700">
-                           <input
-                            type="number"
-                            min="1"
+                        <div className="flex gap-2">
+                          <div className="w-14 h-10 bg-slate-800 rounded-lg flex items-center justify-center border border-slate-700">
+                             <input
+                              type="number"
+                              min="1"
+                              disabled={!isPremium}
+                              className="w-full bg-transparent text-center text-sm font-bold focus:outline-none" 
+                              value={settings.screenFreeze.triggerValue ?? settings.screenFreeze.triggerAfterMinutes ?? 10}
+                              onChange={(e) => updateSetting(['screenFreeze', 'triggerValue'], Number(e.target.value || 1))}
+                            />
+                          </div>
+                          <select
                             disabled={!isPremium}
-                            className="w-full bg-transparent text-center text-sm font-bold focus:outline-none" 
-                            value={settings.screenFreeze.triggerAfterMinutes}
-                            onChange={(e) => updateSetting(['screenFreeze', 'triggerAfterMinutes'], Number(e.target.value || 1))}
-                          />
+                            className="h-10 bg-slate-800 rounded-lg border border-slate-700 text-sm font-bold text-slate-300 px-2 focus:outline-none"
+                            value={settings.screenFreeze.triggerUnit || 'minutes'}
+                            onChange={(e) => updateSetting(['screenFreeze', 'triggerUnit'], e.target.value)}
+                          >
+                            <option value="minutes">mins</option>
+                            <option value="seconds">secs</option>
+                          </select>
                         </div>
-                        <span className="text-[11px] text-slate-400">mins distracted</span>
+                        <span className="text-[11px] text-slate-400">distracted</span>
                       </div>
                     </div>
 
