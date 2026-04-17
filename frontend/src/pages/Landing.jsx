@@ -9,7 +9,7 @@ import installExtImg from '../assets/installextension.png';
 import trackAutoImg from '../assets/trackautomamticaly.png';
 import getInsightsImg from '../assets/getAIinsight.png';
 
-const CHROME_STORE_URL = 'https://chrome.google.com/webstore';
+const EXTENSION_DOWNLOAD_URL = '/FocusBuddyExtension.zip';
 
 const useInView = () => {
   const ref = useRef(null);
@@ -179,10 +179,13 @@ export default function Landing() {
             <Reveal delay={220}>
               <div className="mt-8 flex flex-col sm:flex-row justify-center gap-3">
                 <Link to="/signup" className="h-12 px-6 rounded-xl inline-flex items-center justify-center text-white text-[15px] font-semibold" style={{ background: '#2563EB', boxShadow: '0 4px 14px rgba(37,99,235,0.3)' }}>Get Started Free →</Link>
-                <button onClick={() => window.open(CHROME_STORE_URL, '_blank')} className="h-12 px-6 rounded-xl inline-flex items-center justify-center gap-2 text-[15px] border" style={{ borderColor: 'var(--border)' }}>
-                  <span>🌐</span> Install Extension
-                </button>
+                <a href={EXTENSION_DOWNLOAD_URL} download className="h-12 px-6 rounded-xl inline-flex items-center justify-center gap-2 text-[15px] border transition-all hover:bg-zinc-50" style={{ borderColor: 'var(--border)' }}>
+                  <span>📦</span> Download Extension
+                </a>
               </div>
+              <p className="mt-4 text-[11px] text-zinc-400">
+                Not on Store? Download & Load via <span className="text-blue-500 underline cursor-help" title="Go to chrome://extensions, enable Developer Mode, and 'Load unpacked' the extracted folder.">Developer Mode</span>
+              </p>
             </Reveal>
             <div className="mt-6">
               <div style={{ color: '#F59E0B' }}>★★★★★</div>
@@ -315,7 +318,9 @@ export default function Landing() {
                   <div key={i} className="flex items-center gap-2"><span className="w-5 h-5 rounded-full text-white text-xs flex items-center justify-center" style={{ background: 'var(--focused)' }}>✓</span>{i}</div>
                 ))}
               </div>
-              <button onClick={() => window.open(CHROME_STORE_URL, '_blank')} className="mt-8 px-5 py-3 rounded-xl border text-white inline-flex items-center gap-2" style={{ background: '#1C1917', borderColor: '#292524' }}>🌐 Download Extension Free</button>
+              <a href={EXTENSION_DOWNLOAD_URL} download className="mt-8 px-5 py-3 rounded-xl border text-white inline-flex items-center gap-2 transition-transform hover:scale-105" style={{ background: '#1C1917', borderColor: '#292524' }}>
+                <span>📦</span> Download Extension ZIP
+              </a>
             </Reveal>
             <Reveal className="lg:col-span-2">
               <div className="mx-auto w-[320px] rounded-2xl border p-5 text-white" style={{ background: '#1C1917', borderColor: '#292524', animation: 'float 4s ease-in-out infinite' }}>
