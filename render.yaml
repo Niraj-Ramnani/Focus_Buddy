@@ -2,6 +2,7 @@ services:
   # FocusBuddy ML API (Python/FastAPI)
   - type: web
     name: focusbuddy-ml
+    plan: free
     env: python
     rootDir: ml-model
     buildCommand: pip install -r requirements.txt
@@ -10,6 +11,7 @@ services:
   # FocusBuddy Backend (Node.js/Express)
   - type: web
     name: focusbuddy-backend
+    plan: free
     env: node
     rootDir: backend
     buildCommand: npm install
